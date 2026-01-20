@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Środowiska
+.venv/
+venv/
+env/
+
+# IDE / edytory
+.vscode/
+.idea/
+
+# Pliki tymczasowe
+*.log
+*.sqlite3
+db.sqlite3
+
+# Pliki statyczne generowane
+staticfiles/
+media/
